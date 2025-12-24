@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and set values.
+# IMPORTANT: s3_bucket_name must be globally unique.
+
+aws_region      = "us-east-1"
+project_name    = "terraform-aws-ha-webstack"
+s3_bucket_name  = "your-unique-bucket-name-here"
+
+# Optional (recommended to lock SSH down to your public IP)
+# ssh_ingress_cidrs = ["YOUR_PUBLIC_IP/32"]
